@@ -1,97 +1,164 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+📱 Student Lead Management App (React Native CLI)
 
-# Getting Started
+A pure React Native CLI mobile application for managing student leads efficiently.
+The app allows users to add, view, edit, delete, search, paginate, and directly call student leads, with all data stored locally using AsyncStorage.
 
-> **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
+This project demonstrates real-world React Native concepts such as navigation, async storage, keyboard handling, pagination, and clean UI structuring.
 
-## Step 1: Start Metro
+🚀 Features
+🧑‍🎓 Student Lead Management
 
-First, you will need to run **Metro**, the JavaScript build tool for React Native.
+Add student leads with the following details:
 
-To start the Metro dev server, run the following command from the root of your React Native project:
+Name
 
-```sh
-# Using npm
-npm start
+Email
 
-# OR using Yarn
-yarn start
-```
+Mobile Number
 
-## Step 2: Build and run your app
+Father’s Name
 
-With Metro running, open a new terminal window/pane from the root of your React Native project, and use one of the following commands to build and run your Android or iOS app:
+Address
 
-### Android
+City
 
-```sh
-# Using npm
-npm run android
+State
 
-# OR using Yarn
-yarn android
-```
+School Name
 
-### iOS
+📋 Lead Listing
 
-For iOS, remember to install CocoaPods dependencies (this only needs to be run on first clone or after updating native deps).
+Display all student leads using FlatList
 
-The first time you create a new project, run the Ruby bundler to install CocoaPods itself:
+Optimized rendering for large datasets
 
-```sh
-bundle install
-```
+Pagination implemented for better performance
 
-Then, and every time you update your native dependencies, run:
+✏️ Edit & 🗑 Delete
 
-```sh
-bundle exec pod install
-```
+Edit any existing student lead on a separate screen
 
-For more information, please visit [CocoaPods Getting Started guide](https://guides.cocoapods.org/using/getting-started.html).
+Delete leads with confirmation using Alert
 
-```sh
-# Using npm
-npm run ios
+🔍 Search Functionality
 
-# OR using Yarn
-yarn ios
-```
+Search students instantly using a text input
 
-If everything is set up correctly, you should see your new app running in the Android Emulator, iOS Simulator, or your connected device.
+Filter leads by name or mobile number
 
-This is one way to run your app — you can also build it directly from Android Studio or Xcode.
+📞 Call Feature
 
-## Step 3: Modify your app
+Call any student directly
 
-Now that you have successfully run the app, let's make changes!
+Tapping the Call button opens the device’s dialer with the student’s number
 
-Open `App.tsx` in your text editor of choice and make some changes. When you save, your app will automatically update and reflect these changes — this is powered by [Fast Refresh](https://reactnative.dev/docs/fast-refresh).
+🧭 Navigation
 
-When you want to forcefully reload, for example to reset the state of your app, you can perform a full reload:
+Bottom Tab Navigation for smooth screen switching
 
-- **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Dev Menu**, accessed via <kbd>Ctrl</kbd> + <kbd>M</kbd> (Windows/Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (macOS).
-- **iOS**: Press <kbd>R</kbd> in iOS Simulator.
+Separate screens for:
 
-## Congratulations! :tada:
+Add Student
 
-You've successfully run and modified your React Native App. :partying_face:
+Student List
 
-### Now what?
+Edit Student
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [docs](https://reactnative.dev/docs/getting-started).
+⌨️ Keyboard Handling
 
-# Troubleshooting
+Automatic keyboard focus on the form screen
 
-If you're having issues getting the above steps to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
+Implemented using useFocusEffect
 
-# Learn More
+Improved user experience for faster data entry
 
-To learn more about React Native, take a look at the following resources:
+💾 Local Storage
 
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+Uses AsyncStorage to store student data locally
+
+Data persists even after app restart
+
+🛠 Tech Stack
+
+React Native CLI
+
+JavaScript
+
+AsyncStorage
+
+React Navigation (Bottom Tabs)
+
+FlatList
+
+StyleSheet
+
+useFocusEffect
+
+Ionicons
+
+Linking API (for call feature)
+
+📂 Project Structure (Simplified)
+src/
+│── screens/
+│   ├── StudentDisplay.jsx
+│   ├── StudentForm.jsx
+│
+│── component/
+│   └── BottomTabs.jsx
+│
+│── utils/
+│   └── asyncStorage.jsx
+│   └── statesAndCities.jsx
+│
+│── App.js
+
+⚙️ Installation & Setup
+1️⃣ Clone the Repository
+git clone https://github.com/Anshbudhiraja/Sitegalleria-pvt-ltd.git
+cd Sitegalleria-pvt-ltd
+
+2️⃣ Install Dependencies
+npm install
+
+or
+
+yarn install
+
+3️⃣ Run on Android
+npx react-native run-android
+
+4️⃣ Generate APK (Optional)
+cd android
+./gradlew assembleRelease
+
+
+The APK will be available at:
+
+android/app/build/outputs/apk/release/
+
+📱 Screens Overview
+
+Add Student Screen
+
+Form with auto keyboard focus
+
+Input validation
+
+Student List Screen
+
+FlatList with pagination
+
+Search bar
+
+Call, Edit, Delete actions
+
+Edit Student Screen
+
+Pre-filled form for updating details
+
+
+👨‍💻 Author
+
+Ansh Budhiraja
+React Native & Software Developer

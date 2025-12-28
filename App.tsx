@@ -1,17 +1,11 @@
-/**
- * Sample React Native App
- * https://github.com/facebook/react-native
- *
- * @format
- */
-
 import { NewAppScreen } from '@react-native/new-app-screen';
-import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
+import { StatusBar, StyleSheet, useColorScheme, View,} from 'react-native';
+import { NavigationContainer } from "@react-navigation/native";
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
-
+import BottomTabs from "./app/component/BottomTabs";
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
@@ -28,10 +22,13 @@ function AppContent() {
 
   return (
     <View style={styles.container}>
-      <NewAppScreen
+      {/* <NewAppScreen
         templateFileName="App.tsx"
         safeAreaInsets={safeAreaInsets}
-      />
+      /> */}
+      <NavigationContainer>
+      <BottomTabs />
+    </NavigationContainer>
     </View>
   );
 }
